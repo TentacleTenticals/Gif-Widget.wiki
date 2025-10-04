@@ -31,3 +31,5 @@
   * Нажмите Create
   * Вы увидите экран OAuth client created
   * Скопируйте Client ID / Скачайте JSON файл, нажав Download JSON
+  * Если вы не скачивали JSON, то подождите создания клиента, и после перейдите [сюда](https://console.cloud.google.com/auth/clients), если вас не перебросило
+  * Выберите созданный клиент, и в правом нижнем углу скопируйте Client Secret
