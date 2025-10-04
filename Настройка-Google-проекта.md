@@ -22,14 +22,15 @@
 * Перейдите [сюда](https://console.cloud.google.com/auth/overview?hl=ru), если вас не перебросило
 * Metrics
   * You haven't configured any OAuth clients for this project yet
-    * Нажмите Create Oauth Client, или `[Create OAuth client](https://console.cloud.google.com/auth/clients/create?hl=ru)`
+    * Нажмите **Create Oauth Client**, или [Create OAuth client](https://console.cloud.google.com/auth/clients/create?hl=ru)
   * Create OAuth client ID
-    * Application Type - Web Application. Это важно!
-    * Name - Имя. Любое.
-    * Authorized redirect URIs - редирект ссылка
-    * Нажмите Add URI и введите ссылку
+    * **Application Type** - Web Application. Это важно!
+    * **Name** - Имя
+      * Выберите любое, или оставьте дефолт
+    * **Authorized redirect URIs** - Редирект ссылка
+      * Нажмите Add URI и введите ссылку
   * Нажмите Create
-  * Вы увидите экран OAuth client created
-  * Скопируйте Client ID / Скачайте JSON файл, нажав Download JSON
+  * Вы увидите экран **OAuth client created**
+  * Скопируйте **Client ID**/Скачайте JSON файл, нажав **Download JSON**
   * Если вы не скачивали JSON, то подождите создания клиента, и после перейдите [сюда](https://console.cloud.google.com/auth/clients), если вас не перебросило
-  * Откройте созданный клиент, нажав кнопку-карандаш справа, или тыкните имя клиента, затем в правом нижнем углу скопируйте Client Secret
+  * Откройте созданный клиент, нажав кнопку-карандаш справа, или тыкните имя клиента, затем в правом нижнем углу скопируйте **Client Secret**
