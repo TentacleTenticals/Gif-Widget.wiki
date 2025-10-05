@@ -17,5 +17,5 @@
 Настройка Google проекта. После этого, вы получите **clientID** и **clientToken**.
 ***
 
-### [Получение Oauth токена](https://github.com/TentacleTenticals/Gif-Widget/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-Oauth-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0)
+## [Получение Oauth токена](https://github.com/TentacleTenticals/Gif-Widget/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-Oauth-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0)
 Токен позволит получать доступ к Firestore базе данных. **refToken**
